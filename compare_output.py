@@ -13,8 +13,3 @@ mismatches = total - matches
 print(f"Total rows:   {total}")
 print(f"Matching:     {matches}  ({matches/total*100:.2f}%)")
 print(f"Mismatching:  {mismatches}  ({mismatches/total*100:.2f}%)")
-
-#if mismatches > 0:
-#    diff = merged[merged["Label_onnx"] != merged["Label_rfc"]]
-#    print("\nMismatched rows:")
-#    print(diff.to_string(index=False))
