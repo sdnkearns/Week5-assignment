@@ -1,0 +1,15 @@
+--- 1. Data Loading ---
+Training dataset loaded with 42000 rows and 785 columns.
+Test dataset loaded with 28000 rows and 784 columns.
+
+Complete PCA on Training and Test datasets
+Performing PCA to retain 95% of variance...
+Perform PCA script execution time: 0.5688 seconds
+Number of principal components selected: 154
+
+Random Forest Classifier - Fixed PCA Dataset
+Fitting Random Forest on PCA-transformed data...
+Predicting on the PCA-transformed test data...
+Submission file 'rfc3_submit.csv' has been created.
+Random Forest PCA dataset script execution time: 6.9627 seconds
+Random Forest PCA prediction execution time: 0.1539 seconds
